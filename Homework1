@@ -1,0 +1,32 @@
+#include <iostream>
+using namespace std;
+
+// Function to find the sum of the Greatest Common Divisor (GCD) and Least Common Multiple (LCM)
+int sumOfGCDandLCM(int a, int b) {
+    int val1 = a; 
+    int val2 = b;
+    int gcd = 0;
+    int lcm = 0;
+    //Euclid's Algorithm
+    //while loop that stops once a value that renders a remainder of 0 is reached
+    while(val2 != 0){ * w
+        int tempVal = val2;
+        val2 = val1 % val2; 
+        val1 = tempVal; 
+    }
+        gcd = val1; 
+        lcm = (a * b) / gcd; 
+    return gcd + lcm;
+       
+}
+
+int main() {
+    int a, b;
+    cout << "Enter two integers for GCD and LCM: ";
+    cin >> a >> b;
+
+    int sum = sumOfGCDandLCM(a, b);
+    cout << "Sum of the GCD and LCM of " << a << " and " << b << " is: " << sum << endl;
+
+    return 0;
+}
